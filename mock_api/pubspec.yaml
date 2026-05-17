@@ -1,0 +1,6 @@
+name: lab6_mock_api
+description: Local mock API for testing the Lab 6 Flutter frontend.
+publish_to: none
+
+environment:
+  sdk: ^3.11.5

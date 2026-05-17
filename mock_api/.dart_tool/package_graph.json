@@ -1,0 +1,14 @@
+{
+  "roots": [
+    "lab6_mock_api"
+  ],
+  "packages": [
+    {
+      "name": "lab6_mock_api",
+      "version": "0.0.0",
+      "dependencies": [],
+      "devDependencies": []
+    }
+  ],
+  "configVersion": 1
+}

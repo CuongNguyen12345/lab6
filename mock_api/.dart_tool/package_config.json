@@ -1,0 +1,16 @@
+{
+  "configVersion": 2,
+  "packages": [
+    {
+      "name": "lab6_mock_api",
+      "rootUri": "../",
+      "packageUri": "lib/",
+      "languageVersion": "3.11"
+    }
+  ],
+  "generator": "pub",
+  "generatorVersion": "3.11.5",
+  "flutterRoot": "file:///C:/src/flutter",
+  "flutterVersion": "3.41.8",
+  "pubCache": "file:///C:/Users/Win%2011/AppData/Local/Pub/Cache"
+}
